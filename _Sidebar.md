@@ -5,6 +5,7 @@
 - [[Índice]]
 - [[Whatsapp API Research]]
 - [[Arquitectura]]
+- [[Stack Técnico]]
 
 ## Frontend
 

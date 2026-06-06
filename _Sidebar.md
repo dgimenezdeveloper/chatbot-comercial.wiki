@@ -2,7 +2,6 @@
 
 ## Backend
 
-- [[Índice]]
 - [[Whatsapp API Research]]
 - [[Arquitectura]]
 - [[Stack Técnico]]

@@ -1,9 +1,3 @@
-# Bienvenidos a la Wiki del proyecto **Chatbot Comercial**.
-
-**Propósito:** centralizar documentación breve, por responsabilidad, fácil de navegar y mantener.
-
-## Secciones principales
-
 ### Producto
 
 - [[Índice]]

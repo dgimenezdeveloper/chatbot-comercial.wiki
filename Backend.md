@@ -8,7 +8,7 @@ Este espacio deja solo la documentación que sí ayuda al backend. La intención
 | Sección | Descripción |
 |---|---|
 | [[Arquitectura]] | Decisiones técnicas y operativas tomadas para el backend del chatbot comercial |
-| [[Whatsapp API Research]] | Este documento se basa en la investigación realizada sobre la API de WhatsApp Business, sus limitaciones y mejores prácticas. |
+| [[Backend: Whatsapp API Research]] | Este documento se basa en la investigación realizada sobre la API de WhatsApp Business, sus limitaciones y mejores prácticas. |
 | | |
 
 

@@ -63,7 +63,7 @@ Beneficios: latencia baja, persistencia histórica y escalabilidad.
 
 - Plantillas y ejemplos de `Dockerfile` y `docker-compose.yml`: ver [Preparar Entornor del Backend Issue #15](https://github.com/dgimenezdeveloper/chatbot-comercial/issues/15).
 - Investigación WABA y tokens: [WhatsApp API Reasearch](https://github.com/dgimenezdeveloper/chatbot-comercial/wiki/Whatsapp-API-Research).
-- Arquitectura detallada y decisiones: [Arquitectura] (https://github.com/dgimenezdeveloper/chatbot-comercial/wiki/Arquitectura).
+- Arquitectura detallada y decisiones: [Arquitectura](https://github.com/dgimenezdeveloper/chatbot-comercial/wiki/Arquitectura).
 
 ---
 

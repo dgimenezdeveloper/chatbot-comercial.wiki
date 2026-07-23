@@ -1,4 +1,4 @@
-# Chatbot Comercial — Wiki de Métricas y Analítica de Datos
+# Chatbot Comercial — Métricas y Analítica de Datos
 
 > **Versión:** julio 2026 
 

@@ -171,20 +171,30 @@ Valida la transferencia a un operador humano usando el puente de privacidad con 
 * [ ] **Paso 6.1:** Envia el texto libre *"quiero hablar con un representante"* o selecciona `👤 Hablar con un humano`.
   * **Resultado esperado:**
     1. **Cliente:** Recibe confirmación de transferencia y el botón `[ 🔙 Cancelar y Volver ]`.
+<img width="520" height="273" alt="image" src="https://github.com/user-attachments/assets/7c5d4c6d-1cea-488c-aee1-c85a0393d755" />
+
     2. **Dueño:** Recibe una alerta por WhatsApp: `🚨 Atención Requerida [#101] Cliente: Dario Gimenez...`.
 
-<img width="492" height="430" alt="image" src="https://github.com/user-attachments/assets/074fdf61-a99d-44c1-840b-a9da528f2869" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/cc5114de-863a-401e-b126-528e306ca89b" />
+
 
 
 * [ ] **Paso 6.2:** Desde el WhatsApp del dueño, responde: `101 Hola, ¿en qué te puedo ayudar?`.
   * **Resultado esperado:** El cliente recibe el mensaje *"Hola, ¿en qué te puedo ayudar?"* desde la cuenta oficial del bot. **El cliente nunca ve el número personal del dueño.**
+<img width="1080" height="1131" alt="image" src="https://github.com/user-attachments/assets/9d44d478-214b-49f0-a87e-acb7364a1084" />
 
-*(Adjuntar captura)*
+
+---
+<img width="520" height="273" alt="image" src="https://github.com/user-attachments/assets/708ce4d0-d61d-459a-8d62-37b3e3955a6f" />
+
 
 * [ ] **Paso 6.3:** Desde el WhatsApp del dueño, envía: `101 #fin`.
   * **Resultado esperado:** El dueño recibe confirmación de cierre, el cliente es notificado de la reactivación del asistente virtual y el proxy en Redis se elimina.
 
-*(Adjuntar captura)*
+<img width="1080" height="1481" alt="image" src="https://github.com/user-attachments/assets/6a966257-ebdd-4669-9e61-89b45940d5fe" />
+---
+<img width="520" height="287" alt="image" src="https://github.com/user-attachments/assets/6cabd904-ffbb-4d3b-8e8d-d992e86cd0ad" />
+
 
 ---
 
@@ -207,16 +217,3 @@ Valida las tareas programadas de Celery para avisos preventivos.
 *(Adjuntar captura)*
 
 ---
-
-#### 🛡️ Escenario 8: Protección de Estados (Stale Guard y Fallback)
-Valida la resiliencia contra clics fuera de tiempo o texto ambiguo.
-
-* [ ] **Paso 8.1:** Haz clic en un botón interactivo de un mensaje antiguo enviado con anterioridad.
-  * **Resultado esperado:** El bot activa la protección de estado y responde: `⚠️ Esta opción corresponde a un mensaje anterior y ya no está activa.` adjuntando el botón `[ 🔙 Menú Principal ]`.
-
-*(Adjuntar captura)*
-
-* [ ] **Paso 8.2:** Escribe un texto incomprensible 2 veces consecutivas (ej. *"qwerty"* -> *"zxcvb"*).
-  * **Resultado esperado:** Al segundo fallo consecutivo, el bot deriva la conversación a un operador humano notificando al dueño.
-
-*(Adjuntar captura)*

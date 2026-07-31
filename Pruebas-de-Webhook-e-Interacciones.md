@@ -1,27 +1,33 @@
 #### Escenario 1: Inicialización y Menú Principal
 Este flujo valida la bienvenida automática y la lectura del estado inicial [4.3].
 * [x] **Paso 1.1:** Envía la palabra `Hola` (o `menú`) por chat.
-  * **Resultado esperado:** Mensaje de bienvenida de la peluquería con **3 botones interactivos**: `📅 Turnos`, `🛍️ Catálogo` y `❓ FAQ`.
-<img width="467" height="858" alt="image" src="https://github.com/user-attachments/assets/4ac54ccc-91b3-4c35-a709-cacd4b343f35" />
+  * **Resultado esperado:** Mensaje de bienvenida de la peluquería con **3 botones interactivos**: `📅 Gestión de Turnos`, `🛍️ Catálogo` y `❓ Consultas`.
+
+<img width="512" height="910" alt="image" src="https://github.com/user-attachments/assets/27d7c3ca-7260-460c-8738-56a666fa4073" />
+
 
 ---
 
 #### Escenario 2: Agenda y Reserva de Turnos
 Este flujo valida la transición secuencial de la reserva guardando tu sesión en Redis.
-* [x] **Paso 2.1:** Presiona el botón `📅 Turnos`.
-  * **Resultado esperado:** Mensaje del bot con **3 nuevos botones**: `➕ Reservar`, `👀 Ver próximo` y `❌ Cancelar`.
-<img width="466" height="373" alt="image" src="https://github.com/user-attachments/assets/6279dfef-4d74-4296-a8db-85dd9ef96ea8" />
+* [x] **Paso 2.1:** Presiona el botón `📅 Gestión de Turnos`.
+  * **Resultado esperado:** Mensaje del bot con lista interactiva **Ver opciones**.
+<img width="512" height="371" alt="image" src="https://github.com/user-attachments/assets/239721cf-1cbc-409f-bef1-018314dbae69" />
 
-* [x] **Paso 2.2:** Presiona el botón `➕ Reservar`.
-  * **Resultado esperado:** Mensaje descriptivo acompañado del botón de menú desplegable de lista **"Ver Servicios 💇‍♀️"**.
-<img width="466" height="373" alt="image" src="https://github.com/user-attachments/assets/f8aaa9fa-9f1e-4c6b-aba3-ccf522bf8421" />
 
-* [x] **Paso 2.3:** Presiona el botón de lista y selecciona un combo (ej. `Combo Estilo Completo` o `Corte Masculino`).
-  * **Resultado esperado:** Confirmación del servicio y despliegue automático de **3 botones de fecha**: `Hoy`, `Mañana` y `Otro día`.
+* [x] **Paso 2.2:** Presiona el botón ` Ver Opciones`.
+  * **Resultado esperado:** Desplegable con opcioens de selección de servicios, mi cuenta y navegación.
+<img width="398" height="847" alt="image" src="https://github.com/user-attachments/assets/bd6738f8-d85c-4fa1-8057-1b9e6069e1e1" />
 
-<img width="401" height="455" alt="image" src="https://github.com/user-attachments/assets/00fb03a8-9696-4b8b-bf07-230942823383" />
+<img width="398" height="326" alt="image" src="https://github.com/user-attachments/assets/fc6f71c5-10c7-4a41-a85a-42a68c4349ca" />
 
-<img width="466" height="435" alt="image" src="https://github.com/user-attachments/assets/8b89b0d1-b540-4764-8c3e-1c56a5c0da89" />
+
+* [x] **Paso 2.3:** Selecciona un Servicio (ej. `Corte de Cabello`).
+  * **Resultado esperado:** Confirmación del servicio y lista interactiva para selección de horarios.
+
+<img width="395" height="867" alt="image" src="https://github.com/user-attachments/assets/959b54e4-1164-40c4-b53c-54397853d178" />
+
+<img width="395" height="237" alt="image" src="https://github.com/user-attachments/assets/9d3d1e7f-94d5-4862-a4a9-a7054e64bfd1" />
 
 * [x] **Paso 2.4:** Presiona el botón `Hoy` (o `Mañana`).
   * **Resultado esperado:** Despliegue de **3 botones de horario**: `10:00 hs`, `15:00 hs` y `18:00 hs`.
